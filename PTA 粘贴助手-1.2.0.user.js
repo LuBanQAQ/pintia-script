@@ -4,7 +4,7 @@
 // @version      1.2.0
 // @description  仅保留 Ctrl+V 从剪贴板粘贴到 PTA 编辑器的功能；无悬浮窗、无菜单配置、无多余功能。
 // @author       你
-// @match        https://pintia.cn/problem-sets/*/exam/problems/*
+// @match        https://pintia.cn/*
 // @grant        GM_setClipboard
 // @require      https://cdn.jsdelivr.net/npm/sweetalert2@11
 // ==/UserScript==
